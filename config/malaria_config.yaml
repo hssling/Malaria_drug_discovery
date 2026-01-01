@@ -1,0 +1,73 @@
+# Malaria HDT Pipeline Configuration
+# Focus: Severe and Cerebral Malaria Host-Directed Therapy
+
+project:
+  name: "Malaria_HDT_Pipeline"
+  version: "1.0.0"
+  author: "Siddalingaiah H S"
+  email: "hssling@yahoo.com"
+  orcid: "0000-0002-4771-8285"
+  institution: "SIMS Tumkur"
+
+disease:
+  name: "Malaria"
+  pathogen: "Plasmodium falciparum"
+  icd10: "B50-B54"
+  focus: "Severe and Cerebral Malaria"
+  annual_deaths: 619000
+  cerebral_cfr: "15-25%"
+
+gene_signature:
+  size: 50
+  source: "GEO_curated"
+  geo_datasets:
+    - GSE1124    # Cerebral malaria vs uncomplicated
+    - GSE116306  # Severe malaria transcriptomes
+    - GSE157654  # Plasmodium infection kinetics
+    - GSE46496   # Pediatric severe malaria
+
+pathways:
+  endothelial:
+    genes: [ANGPT2, ANGPT1, TEK, VWF, VEGFA, THBD, PROCR, EDN1, NOS3, KDR]
+    weight: 0.95
+  cytokine:
+    genes: [TNF, IL6, IL1B, IFNG, IL10, IL8, CCL2, CXCL10, IL12A, IL18]
+    weight: 0.90
+  coagulation:
+    genes: [F3, SERPINE1, PLAT, PLG, PROS1, F2, FGA, TFPI]
+    weight: 0.85
+  adhesion:
+    genes: [ICAM1, VCAM1, SELE, SELP, CD36, PECAM1, ITGAM]
+    weight: 0.85
+  oxidative:
+    genes: [HMOX1, SOD2, NFE2L2, NQO1, GPX1, CAT, GCLC]
+    weight: 0.80
+  neuroprotection:
+    genes: [BDNF, EPO, EPOR, HIF1A, VEGFA, AQP4, NTRK2]
+    weight: 0.85
+  complement:
+    genes: [C5, C3, CFB, CD59, C5AR1]
+    weight: 0.75
+
+scoring:
+  weights:
+    omics: 0.35
+    open_targets: 0.25
+    druggability: 0.20
+    pathway: 0.10
+    repurposing: 0.10
+  bonuses:
+    fda_approved: 0.05
+    phase3: 0.03
+
+compound_mining:
+  database: "ChEMBL_v33"
+  pchembl_threshold: 6.0
+  confidence_minimum: 7
+
+output:
+  figures: 5
+  tables: 3
+  references: 35
+  word_count: 3200
+  format: "IJMM"

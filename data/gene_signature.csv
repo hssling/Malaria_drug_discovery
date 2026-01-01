@@ -1,0 +1,51 @@
+Gene,Symbol,Pathway,Severity_Relevance,PubMed_Count,Druggability,Description
+Angiopoietin-2,ANGPT2,endothelial,Severe,520,High,Endothelial destabilization marker
+Angiopoietin-1,ANGPT1,endothelial,Protective,380,High,Endothelial stabilization factor
+TEK Receptor Tyrosine Kinase,TEK,endothelial,Both,245,High,Angiopoietin receptor (Tie2)
+Von Willebrand Factor,VWF,endothelial,Severe,410,Moderate,Endothelial activation marker
+Vascular Endothelial Growth Factor A,VEGFA,endothelial,Severe,650,High,Vascular permeability mediator
+Thrombomodulin,THBD,coagulation,Protective,280,Moderate,Anticoagulant protein
+Endothelial Protein C Receptor,PROCR,coagulation,Protective,190,Moderate,PfEMP1-EPCR binding target
+Endothelin-1,EDN1,endothelial,Severe,320,High,Vasoconstrictor
+Endothelial Nitric Oxide Synthase,NOS3,endothelial,Protective,485,High,Nitric oxide production
+VEGF Receptor 2,KDR,endothelial,Severe,380,High,VEGF signaling receptor
+Tumor Necrosis Factor,TNF,cytokine,Severe,1250,High,Pro-inflammatory cytokine
+Interleukin-6,IL6,cytokine,Severe,980,High,Acute phase response
+Interleukin-1 Beta,IL1B,cytokine,Severe,720,High,Inflammasome effector
+Interferon Gamma,IFNG,cytokine,Severe,650,High,Macrophage activation
+Interleukin-10,IL10,cytokine,Protective,485,High,Anti-inflammatory cytokine
+Interleukin-8,IL8,cytokine,Severe,520,Moderate,Neutrophil chemotaxis
+C-C Motif Chemokine Ligand 2,CCL2,cytokine,Severe,380,Moderate,Monocyte recruitment
+C-X-C Motif Chemokine Ligand 10,CXCL10,cytokine,Cerebral,420,Moderate,T cell recruitment
+Interleukin-12A,IL12A,cytokine,Both,285,High,Th1 polarization
+Interleukin-18,IL18,cytokine,Severe,245,High,Inflammasome product
+Tissue Factor,F3,coagulation,Severe,380,High,Coagulation initiator
+Plasminogen Activator Inhibitor-1,SERPINE1,coagulation,Severe,420,Moderate,Fibrinolysis inhibitor
+Tissue Plasminogen Activator,PLAT,coagulation,Both,285,High,Fibrinolysis activator
+Plasminogen,PLG,coagulation,Both,180,Moderate,Fibrinolysis substrate
+Protein S,PROS1,coagulation,Protective,145,Moderate,Anticoagulant cofactor
+Intercellular Adhesion Molecule 1,ICAM1,adhesion,Severe,580,High,Leukocyte adhesion
+Vascular Cell Adhesion Molecule 1,VCAM1,adhesion,Severe,420,High,Cytoadherence target
+E-Selectin,SELE,adhesion,Severe,320,Moderate,Endothelial activation
+P-Selectin,SELP,adhesion,Severe,280,Moderate,Platelet-endothelial interaction
+CD36,CD36,adhesion,Severe,450,High,iRBC cytoadherence receptor
+PECAM-1,PECAM1,adhesion,Both,180,Moderate,Endothelial junction
+Integrin Subunit Alpha M,ITGAM,adhesion,Severe,285,Moderate,Mac-1 integrin
+Heme Oxygenase-1,HMOX1,oxidative,Protective,520,High,Heme detoxification
+Superoxide Dismutase 2,SOD2,oxidative,Protective,380,Moderate,Antioxidant enzyme
+Nuclear Factor Erythroid 2 Like 2,NFE2L2,oxidative,Protective,420,High,Master antioxidant regulator (Nrf2)
+NAD(P)H Quinone Dehydrogenase 1,NQO1,oxidative,Protective,180,Moderate,Detoxification enzyme
+Glutathione Peroxidase 1,GPX1,oxidative,Protective,245,Moderate,Glutathione metabolism
+Catalase,CAT,oxidative,Protective,180,Moderate,H2O2 detoxification
+Glutamate-Cysteine Ligase Catalytic,GCLC,oxidative,Protective,145,Moderate,Glutathione synthesis
+Brain Derived Neurotrophic Factor,BDNF,neuroprotection,Cerebral,420,High,Neurotrophin
+Erythropoietin,EPO,neuroprotection,Cerebral,580,High,Neuroprotectant
+Erythropoietin Receptor,EPOR,neuroprotection,Cerebral,180,Moderate,EPO signaling
+Hypoxia Inducible Factor 1 Subunit Alpha,HIF1A,neuroprotection,Severe,650,High,Hypoxia response
+Aquaporin 4,AQP4,neuroprotection,Cerebral,245,Moderate,Brain water channel
+NTRK2,NTRK2,neuroprotection,Cerebral,180,High,BDNF receptor (TrkB)
+Complement C5,C5,complement,Severe,320,High,Terminal complement
+Complement C3,C3,complement,Severe,420,High,Central complement
+Complement Factor B,CFB,complement,Severe,145,Moderate,Alternative pathway
+CD59,CD59,complement,Protective,180,Moderate,MAC inhibitor
+C5a Receptor 1,C5AR1,complement,Severe,280,High,Anaphylatoxin receptor
